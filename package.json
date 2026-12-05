@@ -1,0 +1,11 @@
+{
+  "name": "u-calm-fox-70-9340-the-pettiest-line-a-program-ever-b5a4759c",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Writes one 140-char line about software's pettiest betrayal to /output/entry.txt.",
+  "license": "MIT",
+  "scripts": {
+    "entry": "MAKEFUN_OUTPUT_DIR=out node main.ts"
+  }
+}
